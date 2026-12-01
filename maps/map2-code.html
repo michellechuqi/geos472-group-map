@@ -79,11 +79,11 @@
     </div>
     <div class="legend-item">
       <span class="legend-colour" style="background: #ffffd4"></span>
-      0 to 30 metres above mean sea level
+      0 to 29 metres above mean sea level
     </div>
     <div class="legend-item">
       <span class="legend-colour" style="background: #fed98e"></span>
-      31 to 69 metres above mean sea level
+      30 to 69 metres above mean sea level
     </div>
     <div class="legend-item">
       <span class="legend-colour" style="background: #fe9929"></span>
@@ -91,11 +91,11 @@
     </div>
     <div class="legend-item">
       <span class="legend-colour" style="background: #d95f0e"></span>
-      123 to 187 metres above mean sea level
+      113 to 186 metres above mean sea level
     </div>
     <div class="legend-item">
       <span class="legend-colour" style="background: #993404"></span>
-      188 to 247 metres above mean sea level
+      187 to 247 metres above mean sea level
     </div>
   </div>
 
@@ -120,7 +120,7 @@
     window.map = map;
 
     // url of raw data of Metro Van DAs:
-    const url = 'https://raw.githubusercontent.com/michellechuqi/geos472-group-map/main/webMapData.geojson';
+    const url = 'https://raw.githubusercontent.com/michellechuqi/geos472-group-map/main/webMapData2.geojson';
     let DAs;
     // url of DEM pmtiles:
     // making mbtiles then converting to pmtiles: Day 12 lecture
@@ -134,16 +134,14 @@
       'fill-color': [
         'case',
         ['==', ['get', 'elevation'], 255], '#bdbdbd', // for DAs with specific elevation of 255
-
         ['step', ['get', 'elevation'],
-          // ranges below from https://michellechuqi.github.io/geos472-group-map/aspatial-EDA/eda.html
+          // ranges below from https://michellechuqi.github.io/geos472-group-map/aspatial-eda2.html
           // colour scheme from https://colorbrewer2.org/#type=sequential&scheme=RdPu&n=5
-          '#ffffd4', // elevation 0 to 30: pale orange
-          31, '#fed98e', // elevation of 31 to 69
-          70, '#fe9929', // elevation of 70 to 112
-          123, '#d95f0e', // elevation of 123 to 187
-          188, '#993404', // elevation of 188 to 247: darkest orange
-          247, '#b0b0b0'
+          '#ffffd4', // elevation 0 to 29: pale orange
+          30, '#fed98e', 
+          70, '#fe9929', 
+          113, '#d95f0e', 
+          187, '#993404' 
         ]
       ],
       'fill-opacity': 0.6,
