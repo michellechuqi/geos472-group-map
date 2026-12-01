@@ -58,23 +58,23 @@
       <h4>Map uses the natural breaks classification method</h4>
       <div class="legend-item">
         <span class="legend-colour" style="background: #feebe2"></span>
-        0 to 4318 people per square km
+        0 to 4459 people per square km
       </div>
       <div class="legend-item">
         <span class="legend-colour" style="background: #fbb4b9"></span>
-        4319 to 10816 people per square km
+        4460 to 10,662 people per square km
       </div>
       <div class="legend-item">
         <span class="legend-colour" style="background: #f768a1"></span>
-        10817 to 22860 people per square km
+        10,663 to 22,020 people per square km
       </div>
       <div class="legend-item">
         <span class="legend-colour" style="background: #c51b8a"></span>
-        22861 to 43398 people per square km
+        22,021 to 53,348 people per square km
       </div>
       <div class="legend-item">
         <span class="legend-colour" style="background: #7a0177"></span>
-        43399 to 76693 people per square km
+        53,349 to 296,170 people per square km
       </div>
      </div>
 
@@ -85,13 +85,13 @@
     const map = new maplibregl.Map({
         container: 'mapid',                  // the id of the div above
         center: [-123.1140, 49.2608],    // [longitude, latitude] of Vancouver City Hall
-        zoom: 14,
+        zoom: 10,
         style: 'https://tiles.versatiles.org/assets/styles/colorful/style.json'   // free from https://makewithmaplibre.com/basemaps/styles/versatiles-colorful/
       });
     // A module keeps its names to itself. This line lets you type map in the console under the code.
     window.map = map;
     // url of raw data of Metro Van DAs from geos472-group-map GitHub repo:
-    const url = 'https://raw.githubusercontent.com/michellechuqi/geos472-group-map/main/webMapData.geojson';
+    const url = 'https://raw.githubusercontent.com/michellechuqi/geos472-group-map/main/webMapData2.geojson';
 
 
 // ========================== 
@@ -99,14 +99,15 @@
 // ==========================    
       // symbology for pop density per DA: choropleth colours vary by population density
     const DAsPaint = {
-        'fill-color': ['step', ['get', 'pop_density'], 
+        'fill-color': ['step', ['get', 'pd_rounded_1'], 
+        // 'step' uses lower-bounds
         // ranges below from EDA
         // colour scheme from https://colorbrewer2.org/#type=sequential&scheme=RdPu&n=5
-        '#feebe2', // pd below 4318: pale pink
-        4319, '#fbb4b9', // pop of 4317 to 10816
-        10817, '#f768a1', 
-        22861, '#c51b8a', 
-        43399, '#7a0177', 
+        '#feebe2', // pd of 0 to 4459: pale pink
+        4460, '#fbb4b9', // pd of 4460 to 10662
+        10663, '#f768a1', 
+        22021, '#c51b8a', 
+        53349, '#7a0177', // darkest pink
       ],
       'fill-opacity': 0.4,
       'fill-outline-color': '#000000' // black
