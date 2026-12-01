@@ -33,4 +33,4 @@ The places in the maps' code files where AI was consulted. Other consultations a
  
 
 ## Exploratory (aspatial) data analysis:
-[https://michellechuqi.github.io/geos472-group-map/aspatial-EDA/eda.html](https://michellechuqi.github.io/geos472-group-map/aspatial-eda2.html)
+[[https://michellechuqi.github.io/geos472-group-map/aspatial-EDA/eda.html](https://michellechuqi.github.io/geos472-group-map/aspatial-eda2.html)](https://michellechuqi.github.io/geos472-group-map/aspatial-eda2.html)
