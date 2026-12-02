@@ -25,7 +25,7 @@ For this reason, we mapped the impacts of sea level rise on people across the me
 
 # Map 1: Dissemination Areas in Metro Vancouver coloured by population density as reported in the 2021 Census
 
-Explore the map here: [Map 1](https://michellechuqi.github.io/geos472-group-map/maps/map1-code.html)
+[Explore Map 1 here.](https://michellechuqi.github.io/geos472-group-map/maps/map1-code.html)
 
 Map 1 seeks to look at how many people live in Metro Vancouver, and where they are located by dissemination areas within the Vancouver Census Metro Area (Vancouver CMACA).
 
@@ -39,7 +39,7 @@ In addition to choropleth visualisation, hover and click popups further aid the 
 
 # Map 2: Dissemination Areas in Metro Vancouver coloured by elevation as reported by GeoBC
 
-Explore the map here: [Map 2](https://michellechuqi.github.io/geos472-group-map/maps/map2-code.html)
+[Explore Map 2 here.](https://michellechuqi.github.io/geos472-group-map/maps/map2-code.html)
 
 Map 2 looks at the relationship between population, population density, and elevation in Vancouver CMACA. 
 
