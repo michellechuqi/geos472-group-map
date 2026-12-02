@@ -1,5 +1,5 @@
 ## Michelle H, Uku F, and Ira G's final project for GEOS 472 
-Welcome :) Here you will find our narrative essay and where to do to retrieve what data or documentation.
+Welcome :) Here you will find our narrative essay and where to retrieve what data or documentation.
 
 # Introduction
 Over the next 100 years sea levels around Vancouver are expected to rise approximately one meter (McClearn, 2018). This increase follows the most likely shared socioeconomic pathway (SSP) for the globe. SSP explains how population, economic growth, urbanization, and technology shape greenhouse gas emissions and by extension, the climate crisis and sea level rise (CMIP6 and Shared Socio-economic Pathways overview, n.d.) (Figure 1). Increases in sea level make catastrophic coastal flooding events more dangerous. For municipal and regional planners, the concern is not how to manage regular and predictable flooding events, but how to plan for irregular floods that typically bring catastrophic consequences. 
