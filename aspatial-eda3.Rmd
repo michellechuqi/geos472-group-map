@@ -1,0 +1,49 @@
+---
+title: Examining population and elevation distribution of Metro Vancouver Dissemination
+  Areas
+author: "Michelle Huang"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
+```
+
+Packages used: sf, ggplot2, classInt, dplyr.
+
+```{r}
+library(sf)
+library(ggplot2)
+library(classInt)
+library(dplyr)
+```
+Reading .geojson:
+```{r}
+data <- st_read('https://raw.githubusercontent.com/michellechuqi/geos472-group-map/main/webMapData3.geojson')
+```
+
+
+# Elevation distribution
+
+Elevation distribution visualised via histogram:
+```{r}
+ggplot(data, aes(x = elev_rounded)) +
+  geom_histogram(
+    bins = 30,
+    fill = "steelblue",
+    colour = "black"
+  ) +
+  labs(
+    title = "Distribution of DA Elevations",
+    x = "Elevation (metres above mean sea level)",
+    y = "Number of Dissemination Areas"
+  )
+```
+
+Calculating natural breaks ranges for 5 classes:
+```{r}
+nb5_elevation <- classIntervals(data$elev_rounded, n = 5, style = 'jenks')
+nb5_elevation$brks
+```
+
