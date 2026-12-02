@@ -34,4 +34,4 @@ It is a map of all dissemination areas in Metro Vancouver. User can zoom and pan
 The places in the maps' code files where AI was consulted. Other consultations are recorded as comments in the code files themselves.
  
 ## Exploratory (aspatial) data analysis:
-[[https://michellechuqi.github.io/geos472-group-map/aspatial-EDA/eda.html](https://michellechuqi.github.io/geos472-group-map/aspatial-eda2.html)](https://michellechuqi.github.io/geos472-group-map/aspatial-eda2.html)
+https://michellechuqi.github.io/geos472-group-map/aspatial-eda3.html
