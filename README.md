@@ -85,7 +85,7 @@ The maps directory also contains the raw code for both interactive maps.
  
 **Exploratory (aspatial) data analysis**
 
-https://michellechuqi.github.io/geos472-group-map/aspatial-eda/eda3.html
+[https://michellechuqi.github.io/geos472-group-map/aspatial-eda/eda3.html](https://michellechuqi.github.io/geos472-group-map/aspatial-eda/eda3.html)
 
 
 # Works cited
