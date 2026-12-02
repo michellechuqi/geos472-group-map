@@ -7,7 +7,7 @@ Downloaded from https://catalogue.data.gov.bc.ca/dataset/digital-elevation-model
 The relevant tiles that cover all of Metro Vancouver: 92g01w, 02ew, 03ew, 06ew, 07ew, 08w, 10ew, 11e
 
 ## webMapData3.geojson
-Metro Vancouver CMACA, dissemination areas, population as of 2021 downloaded from Simply Analytics. Simply Analytics uses data from the 2021 Canada Census. Clipped to BC Boundaries (source?) to exclude most areas in water.
+Metro Vancouver CMACA, dissemination areas, population as of 2021 downloaded from Simply Analytics. Simply Analytics uses data from the 2021 Canada Census. Clipped to BC boundaries taken from the 2021 Census Boundary files to exclude most areas in water.
 I then added elevation data from the DEMs to the shapefiles of DAs: one mean elevation value was calculated for each DA.
 
 **Properties**:
