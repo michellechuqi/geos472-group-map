@@ -91,15 +91,15 @@
     // A module keeps its names to itself. This line lets you type map in the console under the code.
     window.map = map;
     // url of raw data of Metro Van DAs from geos472-group-map GitHub repo:
-    const url = 'https://raw.githubusercontent.com/michellechuqi/geos472-group-map/main/webMapData2.geojson';
+    const url = 'https://raw.githubusercontent.com/michellechuqi/geos472-group-map/main/webMapData3.geojson';
 
 
 // ========================== 
 // B. STYLING 
 // ==========================    
       // symbology for pop density per DA: choropleth colours vary by population density
-    const DAsPaint = {
-        'fill-color': ['step', ['get', 'pd_rounded_1'], 
+    const DAsPaint = { // used for population
+        'fill-color': ['step', ['get', 'pd_rounded'], 
         // 'step' uses lower-bounds
         // ranges below from EDA
         // colour scheme from https://colorbrewer2.org/#type=sequential&scheme=RdPu&n=5
@@ -132,6 +132,12 @@
             source: 'DAs-source',
             paint: DAsPaint
         });
+
+        map.addLayer({
+            id: 'DAs-boundaries',
+            type: 'line',
+            source: 'DAs-source',
+      });
     });
 
 // ================================
@@ -149,7 +155,7 @@
     hoverPopup.setHTML(
       `DA name and location: ${DA.NAME}<br>
        DA population: ${DA.population}<br>
-       People per square km: ${DA.pd_rounded_1}`
+       People per square km: ${DA.pd_rounded}`
       );
     hoverPopup.addTo(map);
   }
@@ -167,7 +173,7 @@
     clickPopup.setHTML(
       `DA name and location: ${DA.NAME}<br>
        DA population: ${DA.population}<br>
-       People per square km: ${DA.pd_rounded_1}`
+       People per square km: ${DA.pd_rounded}`
       );
     clickPopup.addTo(map);
     }

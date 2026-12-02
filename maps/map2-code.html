@@ -71,31 +71,27 @@
   <!-- div container for map legend: -->
   <div id="legend">
     <h3>Elevation per Dissemination Area</h3>
-    <h4>Choropleth colours are from the majority <br> elevation value extracted from the DEMs.</h4>
+    <h4>Choropleth colours are from the average <br> elevation value extracted from the DEMs.</h4>
     <h4>Map uses the natural breaks <br> classification method</h4>
-   <div class="legend-item">
-      <span class="legend-colour" style="background: #b0b0b0"></span>
-      No conclusive elevation data. (Popups say 255)
-    </div>
     <div class="legend-item">
       <span class="legend-colour" style="background: #ffffd4"></span>
-      0 to 29 metres above mean sea level
+      0 to 37 metres above mean sea level
     </div>
     <div class="legend-item">
       <span class="legend-colour" style="background: #fed98e"></span>
-      30 to 69 metres above mean sea level
+      38 to 80 metres above mean sea level
     </div>
     <div class="legend-item">
       <span class="legend-colour" style="background: #fe9929"></span>
-      70 to 112 metres above mean sea level
+      81 to 154 metres above mean sea level
     </div>
     <div class="legend-item">
       <span class="legend-colour" style="background: #d95f0e"></span>
-      113 to 186 metres above mean sea level
+      155 to 362 metres above mean sea level
     </div>
     <div class="legend-item">
       <span class="legend-colour" style="background: #993404"></span>
-      187 to 247 metres above mean sea level
+      362 to 764 metres above mean sea level
     </div>
   </div>
 
@@ -120,7 +116,7 @@
     window.map = map;
 
     // url of raw data of Metro Van DAs:
-    const url = 'https://raw.githubusercontent.com/michellechuqi/geos472-group-map/main/webMapData2.geojson';
+    const url = 'https://raw.githubusercontent.com/michellechuqi/geos472-group-map/main/webMapData3.geojson';
     let DAs;
     // url of DEM pmtiles:
     // making mbtiles then converting to pmtiles: Day 12 lecture
@@ -131,19 +127,17 @@
     // =============    
     // symbology for DAs: choropleth colours vary by population
     const elevationPaint = {
-      'fill-color': [
-        'case',
-        ['==', ['get', 'elevation'], 255], '#bdbdbd', // for DAs with specific elevation of 255
+      'fill-color':
         ['step', ['get', 'elevation'],
           // ranges below from https://michellechuqi.github.io/geos472-group-map/aspatial-eda2.html
           // colour scheme from https://colorbrewer2.org/#type=sequential&scheme=RdPu&n=5
-          '#ffffd4', // elevation 0 to 29: pale orange
-          30, '#fed98e', 
-          70, '#fe9929', 
-          113, '#d95f0e', 
-          187, '#993404' 
+          '#ffffd4', // elevation 0 to 37: pale orange
+          38, '#fed98e',
+          81, '#fe9929',
+          155, '#d95f0e',
+          363, '#993404'
         ]
-      ],
+      ,
       'fill-opacity': 0.6,
       'fill-outline-color': '#000000' // black
     };
@@ -201,7 +195,7 @@
         }
       });
       map.addLayer({
-        id: 'DAs-highted-layer',
+        id: 'DAs-highlighted-layer',
         type: 'fill',
         source: 'DAs-highlighted-source',
         paint: highlightPaint
@@ -246,8 +240,8 @@
       clickPopup.setLngLat(event.lngLat);
       clickPopup.setHTML(
         `DA name and location: ${DA.NAME}<br>
-       DA elevation (m above mean sea level): ${DA.elevation}<br>
-       DA population: ${DA.population}`
+         DA elevation (m above mean sea level): ${DA.elevation}<br>
+         DA population: ${DA.population}`
       );
       clickPopup.addTo(map);
     }
