@@ -39,7 +39,7 @@ In addition to choropleth visualisation, hover and click popups further aid the 
 
 # Map 2: Dissemination Areas in Metro Vancouver coloured by elevation as reported by GeoBC
 
-Explore the map here: [Map 2}(https://michellechuqi.github.io/geos472-group-map/maps/map2-code.html)
+Explore the map here: [Map 2](https://michellechuqi.github.io/geos472-group-map/maps/map2-code.html)
 
 Map 2 looks at the relationship between population, population density, and elevation in Vancouver CMACA. 
 
@@ -55,12 +55,14 @@ The slider records a projected sea rise value that is then used to identify DAs 
 ## Data directory and sources
 
 **DEM files**
+
 Downloaded from https://catalogue.data.gov.bc.ca/dataset/digital-elevation-model-for-british-columbia-cded-1-250-000
 The relevant tiles that cover all of Metro Vancouver are: 92g01w, 92g02e and w, 92g03e and w, 92g06e and w, 92g07e and w, 92g08w, 92g10e and w, 92g11e.
 
 The mosaicked .tif output and .mbtiles and .pmtiles transformations are stored in the for-DEM directory.
 
 **webMapData3.geojson**
+
 From Simply Analytics, downloaded dissemination area boundaries at the Metro Vancouver CMACA extent and population as of 2021. Simply Analytics uses data from the 2021 Canada Census. Clipped to BC boundaries taken from the 2021 Census Boundary files to exclude most areas in water.
 
 Then added elevation data from the DEMs to the shapefiles of DAs: one mean elevation value was calculated for each DA using the Zonal Statistics tool on ArcGIS Pro.
@@ -76,11 +78,13 @@ Then added elevation data from the DEMs to the shapefiles of DAs: one mean eleva
 * elev_rounded: same as above but rounded to integer
 
 **maps/documentation.md**
+
 The places in the maps' code files where AI was consulted. Other consultations are recorded as comments in the code files themselves.
 
 The maps directory also contains the raw code for both interactive maps.
  
 **Exploratory (aspatial) data analysis**
+
 https://michellechuqi.github.io/geos472-group-map/aspatial-eda/eda3.html
 
 
