@@ -56,7 +56,8 @@ The slider records a projected sea rise value that is then used to identify DAs 
 
 **DEM files**
 
-Downloaded from https://catalogue.data.gov.bc.ca/dataset/digital-elevation-model-for-british-columbia-cded-1-250-000
+Downloaded from (https://catalogue.data.gov.bc.ca/dataset/digital-elevation-model-for-british-columbia-cded-1-250-000).
+
 The relevant tiles that cover all of Metro Vancouver are: 92g01w, 92g02e and w, 92g03e and w, 92g06e and w, 92g07e and w, 92g08w, 92g10e and w, 92g11e.
 
 The mosaicked .tif output and .mbtiles and .pmtiles transformations are stored in the for-DEM directory.
