@@ -1,5 +1,5 @@
 ---
-title: Examining population and elevation distribution of Metro Vancouver Dissemination
+title: Examining population and elevation distributions of Metro Vancouver Dissemination
   Areas
 author: "Michelle Huang"
 date: "`r Sys.Date()`"
@@ -23,6 +23,36 @@ Reading .geojson:
 data <- st_read('https://raw.githubusercontent.com/michellechuqi/geos472-group-map/main/webMapData3.geojson')
 ```
 
+# Population distribution
+
+Population distribution visualised via histogram:
+```{r}
+ggplot(data, aes(x = population)) +
+  geom_histogram(
+    bins = 30,
+    fill = "steelblue",
+    colour = "black"
+  ) +
+  labs(
+    title = "Distribution of DA Populations",
+    x = "Count population",
+    y = "Number of Dissemination Areas"
+  )
+```
+
+Calculating natural breaks ranges for 5 classes:
+```{r}
+nb5_population <- classIntervals(data$population, n = 5, style = 'jenks')
+nb5_population$brks
+```
+
+So natural breaks ranges for population should be:
+
+* 0 to 622,
+* 623 to 966,
+* 963 to 1531,
+* 1532 to 2626,
+* 2627 to 7048
 
 # Elevation distribution
 
@@ -47,3 +77,10 @@ nb5_elevation <- classIntervals(data$elev_rounded, n = 5, style = 'jenks')
 nb5_elevation$brks
 ```
 
+So natural breaks ranges for elevation should be:
+
+* 0 to 37,
+* 38 to 80,
+* 81 to 154,
+* 155 to 362,
+* 363 to 764
