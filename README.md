@@ -82,3 +82,36 @@ The maps directory also contains the raw code for both interactive maps.
  
 **Exploratory (aspatial) data analysis**
 https://michellechuqi.github.io/geos472-group-map/aspatial-eda/eda3.html
+
+
+# Works cited
+
+CMIP6 and Shared Socio-economic Pathways overview (n.d.). Government of Canada.
+https://climate-scenarios.canada.ca/?page=cmip6-overview-notes.
+
+College of Natural Resources & Science. (2025, April 29). Study Finds Flood Risk is Increasing in Pacific Northwest. Cal Poly Humboldt. 
+https://now.humboldt.edu/news/study-finds-flood-risk-increasing-pacific-northwest
+
+NASA & IPCC. (2025). Sea level rise projections in Vancouver, Canada in time frames from 2020 to 2150, by emission scenario (in meters) - Canada. [Data set]. Statista. https://www.statista.com/statistics/1472957/sea-level-rise-projections-in-vancouver-by-scenario/
+
+DiPaola, F., Bhardwaj, A., & Sam, L. (2025). Generating an interactive online map of future sea level rise along the North Shore of Vancouver: methods and insights on enabling geovisualisation for coastal communities. https://arxiv.org/pdf/2304.07469. 
+
+Lyle, T. S., & Mills, T. (2016). Assessing coastal flood risk in a changing climate for the City of Vancouver. Canadian Water Resources Journal, 41(1-2), 343–352. https://doi.org/10.1080/07011784.2015.1126695.
+
+McClearn, M. (2018, May 14). For port of vancouver, underestimating pacific sea-level rises could come at a high price: B.C.'s lower mainland is a busy and constantly growing centre of pacific commerce, but as oceans rise, storm surges could leave many of the biggest facilities under water, Matthew McClearn reports. The Globe and Mail. https://www.proquest.com/newspapers/port-vancouver-underestimating-pacific-sea-level/docview/2038158703/se-2?accountid=14656.
+
+City of Vancouver. (2015, December 15). City of Vancouver Coastal Flood Risk Assessment Phase II. https://vancouver.ca/files/cov/cfra-phase-2-final-report-oct-2016-revision.pdf.
+
+Simonovic, S. P., & Peck, A. (2022). Resilience to climate change‐caused flooding-Metro vancouver case study. River, 1(1), 47-59. https://doi.org/10.1002/rvr2.6.
+
+Drost, P. (2026, November 24). How king tides happen, and what that means amid flood warnings in B.C. CBC News. https://www.cbc.ca/news/science/king-tide-planetary-alignment-flooding-9.7434458.
+
+Government of Canada. (2026). Vancouver (07735). [Data set]. https://www.tides.gc.ca/en/stations/07735.
+
+Mulhern, O. (2020, August 10). Sea Level Rise Projection Map – Vancouver. Earth.Org. https://earth.org/data_visualization/sea-level-rise-by-2100-vancouver/.
+
+Dura, T., Chilton, W., Small, D., Garner, A. J., Hawkes, A., Melgar, D., Engelhart, S. E., Staisch, L. M., Witter, R. C., Nelson, A. R., Kelsey, H. M., Allan, J. C., Bruce, D., DePaolis, J., Priddy, M., Briggs, R. W., Weiss, R., La Selle, S., Willis, M., & Horton, B. P. (2025). Increased flood exposure in the Pacific Northwest following earthquake-driven subsidence and sea-level rise, Earth, Atmospheric, and Planetary Sciences, 122(18). https://doi.org/10.1073/pnas.2424659122.
+
+City of Vancouver. (2014, December). City of Vancouver Coastal Flood Risk Assessment Final Report. https://vancouver.ca/files/cov/cfra-phase-1-final_report.pdf.
+
+Chan, K. (2016, November 3). $800-million storm surge barrier considered for False Creek. Daily Hive. https://dailyhive.com/vancouver/false-creek-storm-surge-barrier.
