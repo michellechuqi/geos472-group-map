@@ -3,7 +3,7 @@ Welcome :) Here you will find our narrative essay and where to retrieve what dat
 
 <iframe 
  src="https://michellechuqi.github.io/geos472-group-map/maps/map1-code.html" 
- width="800"; height="500">
+ style="width=100%; height=500">
 </iframe>
 <iframe
  src="https://michellechuqi.github.io/geos472-group-map/maps/legend1.html"
