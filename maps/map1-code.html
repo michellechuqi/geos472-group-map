@@ -117,6 +117,7 @@
 // C. SOURCES AND LAYERS  
 // ================================
     map.on('load', async function() { // map.on and async from Day 15 - Turf 7 lecture
+     map.resize();
         const response = await fetch(url);
         const DAs = await response.json();
         console.log(DAs.features.length + ' Dissemination Areas');
@@ -138,8 +139,6 @@
             type: 'line',
             source: 'DAs-source',
       });
-
-        map.resize();
     });
 
 // ================================
