@@ -3,12 +3,12 @@ Welcome :) Here you will find our narrative essay and where to retrieve what dat
 
 <iframe 
  src="https://michellechuqi.github.io/geos472-group-map/maps/map1-code.html" 
- height="100%" 
+ height="200" 
  width="100%">
 </iframe>
 <iframe
  src="https://michellechuqi.github.io/geos472-group-map/maps/legend1.html"
- height="100%"
+ height="200"
  width="100%">
 </iframe>
 
