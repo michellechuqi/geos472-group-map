@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<style>
+    #legend {
+        position: absolute;
+        bottom: 30px;
+        right: 20px;
+        background: white;
+        padding: 15px;
+        border-radius: 5px;
+        z-index: 10;
+        box-shadow: 0 1px 5px rgba(0, 0, 0, 0.3);
+    }
+
+    .legend-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 8px;
+        font-size: 13px;
+    }
+
+    .legend-colour {
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        min-width: 20px;
+        margin-right: 10px;
+        border: 1px solid #999;
+    }
+</style>
+<!-- div container for map legend: -->
+<div id="legend">
+    <h3>Population density per Dissemination Area</h3>
+    <h4>Map uses the natural breaks classification method</h4>
+    <div class="legend-item">
+        <span class="legend-colour" style="background: #feebe2"></span>
+        0 to 4459 people per square km
+    </div>
+    <div class="legend-item">
+        <span class="legend-colour" style="background: #fbb4b9"></span>
+        4460 to 10,662 people per square km
+    </div>
+    <div class="legend-item">
+        <span class="legend-colour" style="background: #f768a1"></span>
+        10,663 to 22,020 people per square km
+    </div>
+    <div class="legend-item">
+        <span class="legend-colour" style="background: #c51b8a"></span>
+        22,021 to 53,348 people per square km
+    </div>
+    <div class="legend-item">
+        <span class="legend-colour" style="background: #7a0177"></span>
+        53,349 to 296,170 people per square km
+    </div>
+</div>
+
+</html>
