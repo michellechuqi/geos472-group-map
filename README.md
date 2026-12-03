@@ -21,8 +21,6 @@ Figure 3: Coastal floodplain of City of Vancouver for the present and with sea l
 
 For this reason, we mapped the impacts of sea level rise on people across the metro Vancouver region. To simulate a catastrophic flood and the effect on people in the Metro Vancouver region, we examined which Dissemination Areas a sea level rise of up to five meters (a catastrophic flood) would affect. 
 
-# Cartographic principles - Ira
-
 # Map 1: Dissemination Areas in Metro Vancouver coloured by population density as reported in the 2021 Census
 
 [Explore Map 1 here.](https://michellechuqi.github.io/geos472-group-map/maps/map1-code.html)
@@ -48,6 +46,20 @@ Elevation data was taken from GeoBC, who have made DEM tiles available for publi
 Exploratory data analysis through R Studio revealed the natural breaks in elevation distribution. The number ranges were then used in the code.
 
 The slider records a projected sea rise value that is then used to identify DAs with an aggregated elevation less than or equal to that value. The populations of those DAs are summed and reflected in the “___ people affected” text after clicking on the Highlight Affected DAs button.
+
+# Cartographic principles
+
+## Map 1
+
+Our first map is a choropleth population density map, and because it represents multiple features of the same kind, it is most helpful to feature a single hue ot two adjacent hues (Bartels & van Beurden, 1998; Ingram, n.d.; United Nations, 2009). The hue chosen to symbolize density is less relevant to the interpretation of the data than is the value (or lightness) given to that hue: as population density does not have a widespread, conventionally established hue, the darker areas symbolize greater magnitudes of data, in this case a higher population density. It is, however, also conventionally acceptable to combine adjacent hues for population density, so long as there is a clear progression from less dominant to more dominant colours. (United Nations, 2009)
+
+## Map 2 
+
+Similar to our first map, map 2 is a choropleth map which uses value contrast to differentiate between, and bring attention to, certain features using adjacent hues of increasing intensity (United Nations, 2009). For this map, we chose to use a warmer colour scheme going from light yellow to a dark red so that higher population areas, where one is safest from flooding, will be the easiest areas to spot and differentiate from the base map’s green and blue colour scheme. Taking the interactive element into account, allowing you to highlight DAs affected by a variable (sea level rise), those DAs were highlighted in bright red as a conventional/widespread sign of danger (Bartels & van Beurden, 1998).
+
+## Ranging Method
+
+Because population density varies so much across space, and high-magnitude areas are often close in proximity and quite small, colours can not be chosen in direct proportion to the values of the data (United Nations, 2009). Elevation, similarly, has high-magnitude areas that we do not want to dramatically skew the choropleth by relegating most areas to one class and having select areas dominate most of the remaining classes (Bartels & van Beurden, 1998). Because of this, we chose to use natural breaks for both maps, as they group areas with a number of similar observations into classes, rather than defining each class with an equal interval and letting the data points fall into the classes on their own. It should be mentioned that natural breaks, in grouping areas with such similarity, risk exaggerating the differences between classes, especially for those who are unfamiliar with data ranging methods. However, given the dramatic range of data values in both population density and elevation (especially in the northern section of our DEM), natural breaks were chosen to ensure that classes are distinguishable from one another and convey meaningful observations.
 
 # Limitations - Ira
 
@@ -91,32 +103,46 @@ The maps directory also contains the raw code for both interactive maps.
 
 # Works cited
 
+Bartels, C. J., & van Beurden, A. U. C. J. (1998). Using geographic and cartographic principles for environmental assessment and risk mapping. Journal of Hazardous Materials, 61(1), 115–124. https://doi.org/10.1016/S0304-3894(98)00115-0.
+
+City of Vancouver. (2015, December 15). City of Vancouver Coastal Flood Risk Assessment Phase II. https://vancouver.ca/files/cov/cfra-phase-2-final-report-oct-2016-revision.pdf.
+
+City of Vancouver. (2014, December). City of Vancouver Coastal Flood Risk Assessment Final Report. https://vancouver.ca/files/cov/cfra-phase-1-final_report.pdf.
+
+Chan, K. (2016, November 3). $800-million storm surge barrier considered for False Creek. Daily Hive. https://dailyhive.com/vancouver/false-creek-storm-surge-barrier.
+
+Chu, S. H. Y., Tan, S.-Y., & Mortsch, L. (2021). Social Resilience to Flooding in Vancouver: The Issue of Scale. Environmental Hazards, 20(4), 400–415. https://doi.org/10.1080/17477891.2020.1834345.
+
 CMIP6 and Shared Socio-economic Pathways overview (n.d.). Government of Canada.
 https://climate-scenarios.canada.ca/?page=cmip6-overview-notes.
 
 College of Natural Resources & Science. (2025, April 29). Study Finds Flood Risk is Increasing in Pacific Northwest. Cal Poly Humboldt. 
-https://now.humboldt.edu/news/study-finds-flood-risk-increasing-pacific-northwest
-
-NASA & IPCC. (2025). Sea level rise projections in Vancouver, Canada in time frames from 2020 to 2150, by emission scenario (in meters) - Canada. [Data set]. Statista. https://www.statista.com/statistics/1472957/sea-level-rise-projections-in-vancouver-by-scenario/
+https://now.humboldt.edu/news/study-finds-flood-risk-increasing-pacific-northwest.
 
 DiPaola, F., Bhardwaj, A., & Sam, L. (2025). Generating an interactive online map of future sea level rise along the North Shore of Vancouver: methods and insights on enabling geovisualisation for coastal communities. https://arxiv.org/pdf/2304.07469. 
+
+Drost, P. (2026, November 24). How king tides happen, and what that means amid flood warnings in B.C. CBC News. https://www.cbc.ca/news/science/king-tide-planetary-alignment-flooding-9.7434458.
+
+Dura, T., Chilton, W., Small, D., Garner, A. J., Hawkes, A., Melgar, D., Engelhart, S. E., Staisch, L. M., Witter, R. C., Nelson, A. R., Kelsey, H. M., Allan, J. C., Bruce, D., DePaolis, J., Priddy, M., Briggs, R. W., Weiss, R., La Selle, S., Willis, M., & Horton, B. P. (2025). Increased flood exposure in the Pacific Northwest following earthquake-driven subsidence and sea-level rise, Earth, Atmospheric, and Planetary Sciences, 122(18). https://doi.org/10.1073/pnas.2424659122.
+
+Fotheringham, A. S., & Wong, D. W. S. (1991). The Modifiable Areal Unit Problem in Multivariate Statistical Analysis. Environment and Planning A: Economy and Space, 23(7), 1025–1044. https://doi.org/10.1068/a231025. 
+
+Government of Canada. (2026). Vancouver (07735). [Data set]. https://www.tides.gc.ca/en/stations/07735.
+
+Ingram, U. (n.d.). Chapter 2—Map Elements and Design Principles | Introduction to Cartography. OpenALG. Retrieved November 26, 2026, from https://alg.manifoldapp.org/read/introduction-to-cartography/section/b9662d0a-4926-4947-922d-a67a2cae0eec. 
 
 Lyle, T. S., & Mills, T. (2016). Assessing coastal flood risk in a changing climate for the City of Vancouver. Canadian Water Resources Journal, 41(1-2), 343–352. https://doi.org/10.1080/07011784.2015.1126695.
 
 McClearn, M. (2018, May 14). For port of vancouver, underestimating pacific sea-level rises could come at a high price: B.C.'s lower mainland is a busy and constantly growing centre of pacific commerce, but as oceans rise, storm surges could leave many of the biggest facilities under water, Matthew McClearn reports. The Globe and Mail. https://www.proquest.com/newspapers/port-vancouver-underestimating-pacific-sea-level/docview/2038158703/se-2?accountid=14656.
 
-City of Vancouver. (2015, December 15). City of Vancouver Coastal Flood Risk Assessment Phase II. https://vancouver.ca/files/cov/cfra-phase-2-final-report-oct-2016-revision.pdf.
+Mulhern, O. (2020, August 10). Sea Level Rise Projection Map – Vancouver. Earth.Org. https://earth.org/data_visualization/sea-level-rise-by-2100-vancouver/.
+
+NASA & IPCC. (2025). Sea level rise projections in Vancouver, Canada in time frames from 2020 to 2150, by emission scenario (in meters) - Canada. [Data set]. Statista. https://www.statista.com/statistics/1472957/sea-level-rise-projections-in-vancouver-by-scenario/.
+
+Sanders, B. F., Wing, O. E. J., & Bates, P. D. (2024). Flooding is Not Like Filling a Bath. Earth’s Future, 12(12), e2024EF005164. https://doi.org/10.1029/2024EF005164. 
 
 Simonovic, S. P., & Peck, A. (2022). Resilience to climate change‐caused flooding-Metro vancouver case study. River, 1(1), 47-59. https://doi.org/10.1002/rvr2.6.
 
-Drost, P. (2026, November 24). How king tides happen, and what that means amid flood warnings in B.C. CBC News. https://www.cbc.ca/news/science/king-tide-planetary-alignment-flooding-9.7434458.
-
-Government of Canada. (2026). Vancouver (07735). [Data set]. https://www.tides.gc.ca/en/stations/07735.
-
-Mulhern, O. (2020, August 10). Sea Level Rise Projection Map – Vancouver. Earth.Org. https://earth.org/data_visualization/sea-level-rise-by-2100-vancouver/.
-
-Dura, T., Chilton, W., Small, D., Garner, A. J., Hawkes, A., Melgar, D., Engelhart, S. E., Staisch, L. M., Witter, R. C., Nelson, A. R., Kelsey, H. M., Allan, J. C., Bruce, D., DePaolis, J., Priddy, M., Briggs, R. W., Weiss, R., La Selle, S., Willis, M., & Horton, B. P. (2025). Increased flood exposure in the Pacific Northwest following earthquake-driven subsidence and sea-level rise, Earth, Atmospheric, and Planetary Sciences, 122(18). https://doi.org/10.1073/pnas.2424659122.
-
-City of Vancouver. (2014, December). City of Vancouver Coastal Flood Risk Assessment Final Report. https://vancouver.ca/files/cov/cfra-phase-1-final_report.pdf.
+United Nations Department of Economic and Social Affairs. (2009). Handbook on Geospatial Infrastructure in Support of Census Activities. UN. https://doi.org/10.18356/30560942-en. 
 
 Chan, K. (2016, November 3). $800-million storm surge barrier considered for False Creek. Daily Hive. https://dailyhive.com/vancouver/false-creek-storm-surge-barrier.
