@@ -2,8 +2,9 @@
 Welcome :) Here you will find our narrative essay and where to retrieve what data or documentation.
 
 <iframe 
- src="https://michellechuqi.github.io/geos472-group-map/maps/map1-code.html" 
- style="width=100%; height=500">
+ src="https://michellechuqi.github.io/geos472-group-map/maps/map1-code.html"
+ height="500"
+ width="100%">
 </iframe>
 <iframe
  src="https://michellechuqi.github.io/geos472-group-map/maps/legend1.html"
