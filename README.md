@@ -69,6 +69,7 @@ Both maps make use of pop-ups to display information about DAs, and in line with
 
 On the side of real-world effectiveness, we took a ‘bathtub model’ approach to marking DAs as in danger, which is critiqued by Sanders in the article “Flooding is Not Like Filling a Bath” (2024). The primary issue with this model is that in real life, water does not function as a flat, horizontal surface that extends over land (Sanders et al., 2024). Instead, for accurate analysis, one must take account of peak times, water drainage, and the physics of fluid motion. Using the bathtub model tends to mark low-lying areas with no hydraulic connection to rising water as in danger, fails to take into account urban and flood control infrastructure, and overall has been shown to potentially overestimate coastal flooding by more than 200% (Vousdoukas et al., 2016, as cited in Sanders et al., 2024).
 
+
 Despite the limitations, our maps provide a useful visualization of areas that are at risk of potential flooding, displaying spatial patterns of populations affected that can help inform further research and more detailed assessments of flood vulnerability in Metro Vancouver.
 
 
