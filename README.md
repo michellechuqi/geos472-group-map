@@ -49,19 +49,26 @@ The slider records a projected sea rise value that is then used to identify DAs 
 
 # Cartographic principles
 
-## Map 1
-
 Our first map is a choropleth population density map, and because it represents multiple features of the same kind, it is most helpful to feature a single hue ot two adjacent hues (Bartels & van Beurden, 1998; Ingram, n.d.; United Nations, 2009). The hue chosen to symbolize density is less relevant to the interpretation of the data than is the value (or lightness) given to that hue: as population density does not have a widespread, conventionally established hue, the darker areas symbolize greater magnitudes of data, in this case a higher population density. It is, however, also conventionally acceptable to combine adjacent hues for population density, so long as there is a clear progression from less dominant to more dominant colours. (United Nations, 2009)
-
-## Map 2 
 
 Similar to our first map, map 2 is a choropleth map which uses value contrast to differentiate between, and bring attention to, certain features using adjacent hues of increasing intensity (United Nations, 2009). For this map, we chose to use a warmer colour scheme going from light yellow to a dark red so that higher population areas, where one is safest from flooding, will be the easiest areas to spot and differentiate from the base map’s green and blue colour scheme. Taking the interactive element into account, allowing you to highlight DAs affected by a variable (sea level rise), those DAs were highlighted in bright red as a conventional/widespread sign of danger (Bartels & van Beurden, 1998).
 
-## Ranging Method
+*Ranging Method*
 
 Because population density varies so much across space, and high-magnitude areas are often close in proximity and quite small, colours can not be chosen in direct proportion to the values of the data (United Nations, 2009). Elevation, similarly, has high-magnitude areas that we do not want to dramatically skew the choropleth by relegating most areas to one class and having select areas dominate most of the remaining classes (Bartels & van Beurden, 1998). Because of this, we chose to use natural breaks for both maps, as they group areas with a number of similar observations into classes, rather than defining each class with an equal interval and letting the data points fall into the classes on their own. It should be mentioned that natural breaks, in grouping areas with such similarity, risk exaggerating the differences between classes, especially for those who are unfamiliar with data ranging methods. However, given the dramatic range of data values in both population density and elevation (especially in the northern section of our DEM), natural breaks were chosen to ensure that classes are distinguishable from one another and convey meaningful observations.
 
 # Limitations - Ira
+
+The most important limitation to both of our maps is the modifiable areal unit problem (MAUP), which occurs when visually represented data produce varying results based on the spatial units used, which in this case are dissemination areas (Fotheringham & Wong, 1991), as illustrated in Figure 4. The primary issue arising from the MAUP is that variation between areas sharply decreases as spatial units become larger: data is aggregated throughout the area and presented as one value, giving the illusion that features are not as variable as they are in reality, and hiding small concentrated extremes that would otherwise be represented better with a smaller spatial unit (Fotheringham & Wong, 1991; Openshaw & Taylor, 1979, as cited in Chu et al., 2021). The ways this shows up on our maps are in smoothing out population density and elevation, with elevation in particular having its topographic extremes hidden, making analysis focused on elevation far less accurate.
+
+[Figure 5](visuals/fig5.png)
+
+Figure 5: Example of the effect of the Modifiable Areal Unit Problem on different spatial units (Bartels & Beurden, 1998).
+
+Both maps make use of pop-ups to display information about DAs, and in line with the lack of visual clarity between smaller potential areas within large DAs, pop-ups can present the illusion of spatial precision when displaying exact values (such as elevation or density) over a specific point clicked by a map user. 
+
+	On the side of real-world effectiveness, we took a ‘bathtub model’ approach to marking DAs as in danger, which is critiqued by Sanders in the article “Flooding is Not Like Filling a Bath” (2024). The primary issue with this model is that in real life, water does not function as a flat, horizontal surface that extends over land (Sanders et al., 2024). Instead, for accurate analysis, one must take account of peak times, water drainage, and the physics of fluid motion. Using the bathtub model tends to mark low-lying areas with no hydraulic connection to rising water as in danger, fails to take into account urban and flood control infrastructure, and overall has been shown to potentially overestimate coastal flooding by more than 200% (Vousdoukas et al., 2016, as cited in Sanders et al., 2024).
+	Despite the limitations, our maps provide a useful visualization of areas that are at risk of potential flooding, displaying spatial patterns of populations affected that can help inform further research and more detailed assessments of flood vulnerability in Metro Vancouver.
 
 
 ## Data directory and sources
@@ -129,7 +136,7 @@ Fotheringham, A. S., & Wong, D. W. S. (1991). The Modifiable Areal Unit Problem 
 
 Government of Canada. (2026). Vancouver (07735). [Data set]. https://www.tides.gc.ca/en/stations/07735.
 
-Ingram, U. (n.d.). Chapter 2—Map Elements and Design Principles | Introduction to Cartography. OpenALG. Retrieved November 26, 2026, from https://alg.manifoldapp.org/read/introduction-to-cartography/section/b9662d0a-4926-4947-922d-a67a2cae0eec. 
+Ingram, U. (n.d.). Chapter 2—Map Elements and Design Principles. Introduction to Cartography. OpenALG. Retrieved November 26, 2026, from https://alg.manifoldapp.org/read/introduction-to-cartography/section/b9662d0a-4926-4947-922d-a67a2cae0eec. 
 
 Lyle, T. S., & Mills, T. (2016). Assessing coastal flood risk in a changing climate for the City of Vancouver. Canadian Water Resources Journal, 41(1-2), 343–352. https://doi.org/10.1080/07011784.2015.1126695.
 
