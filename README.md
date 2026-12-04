@@ -57,7 +57,7 @@ Similar to our first map, map 2 is a choropleth map which uses value contrast to
 
 Because population density varies so much across space, and high-magnitude areas are often close in proximity and quite small, colours can not be chosen in direct proportion to the values of the data (United Nations, 2009). Elevation, similarly, has high-magnitude areas that we do not want to dramatically skew the choropleth by relegating most areas to one class and having select areas dominate most of the remaining classes (Bartels & van Beurden, 1998). Because of this, we chose to use natural breaks for both maps, as they group areas with a number of similar observations into classes, rather than defining each class with an equal interval and letting the data points fall into the classes on their own. It should be mentioned that natural breaks, in grouping areas with such similarity, risk exaggerating the differences between classes, especially for those who are unfamiliar with data ranging methods. However, given the dramatic range of data values in both population density and elevation (especially in the northern section of our DEM), natural breaks were chosen to ensure that classes are distinguishable from one another and convey meaningful observations.
 
-# Limitations - Ira
+# Limitations
 
 The most important limitation to both of our maps is the modifiable areal unit problem (MAUP), which occurs when visually represented data produce varying results based on the spatial units used, which in this case are dissemination areas (Fotheringham & Wong, 1991), as illustrated in Figure 4. The primary issue arising from the MAUP is that variation between areas sharply decreases as spatial units become larger: data is aggregated throughout the area and presented as one value, giving the illusion that features are not as variable as they are in reality, and hiding small concentrated extremes that would otherwise be represented better with a smaller spatial unit (Fotheringham & Wong, 1991; Openshaw & Taylor, 1979, as cited in Chu et al., 2021). The ways this shows up on our maps are in smoothing out population density and elevation, with elevation in particular having its topographic extremes hidden, making analysis focused on elevation far less accurate.
 
@@ -71,7 +71,7 @@ Both maps make use of pop-ups to display information about DAs, and in line with
 	Despite the limitations, our maps provide a useful visualization of areas that are at risk of potential flooding, displaying spatial patterns of populations affected that can help inform further research and more detailed assessments of flood vulnerability in Metro Vancouver.
 
 
-## Data directory and sources
+# Data directory and sources
 
 **DEM files**
 
