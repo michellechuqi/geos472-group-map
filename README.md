@@ -61,7 +61,7 @@ Because population density varies so much across space, and high-magnitude areas
 
 The most important limitation to both of our maps is the modifiable areal unit problem (MAUP), which occurs when visually represented data produce varying results based on the spatial units used, which in this case are dissemination areas (Fotheringham & Wong, 1991), as illustrated in Figure 4. The primary issue arising from the MAUP is that variation between areas sharply decreases as spatial units become larger: data is aggregated throughout the area and presented as one value, giving the illusion that features are not as variable as they are in reality, and hiding small concentrated extremes that would otherwise be represented better with a smaller spatial unit (Fotheringham & Wong, 1991; Openshaw & Taylor, 1979, as cited in Chu et al., 2021). The ways this shows up on our maps are in smoothing out population density and elevation, with elevation in particular having its topographic extremes hidden, making analysis focused on elevation far less accurate.
 
-[Figure 5](visuals/fig5.png)
+![Figure 5](visuals/fig5.png)
 
 Figure 5: Example of the effect of the Modifiable Areal Unit Problem on different spatial units (Bartels & Beurden, 1998).
 
