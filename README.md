@@ -1,5 +1,5 @@
 # A Cartographic Analysis of Sea Level Rise and Coastal Flooding in Metro Vancouver
-How many people are affected by different sea level rises in Metro Vancouver, and where do they live?
+**How many people are affected by different sea level rises in Metro Vancouver, and where do they live?**
 
 Michelle H, Uku F, and Ira G's final project for GEOS 472.
 
@@ -164,5 +164,3 @@ Sanders, B. F., Wing, O. E. J., & Bates, P. D. (2024). Flooding is Not Like Fill
 Simonovic, S. P., & Peck, A. (2022). Resilience to climate change‐caused flooding-Metro vancouver case study. River, 1(1), 47-59. https://doi.org/10.1002/rvr2.6.
 
 United Nations Department of Economic and Social Affairs. (2009). Handbook on Geospatial Infrastructure in Support of Census Activities. UN. https://doi.org/10.18356/30560942-en. 
-
-Chan, K. (2016, November 3). $800-million storm surge barrier considered for False Creek. Daily Hive. https://dailyhive.com/vancouver/false-creek-storm-surge-barrier.
